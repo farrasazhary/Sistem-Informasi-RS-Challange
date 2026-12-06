@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+backend-express/.env
+frontend-laravel/.env
+
+# Dependencies
+node_modules/
+backend-express/node_modules/
+vendor/
+frontend-laravel/vendor/
+
+# Laravel generated / runtime files
+frontend-laravel/storage/*.key
+frontend-laravel/storage/logs/*.log
+frontend-laravel/storage/framework/cache/data/*
+!frontend-laravel/storage/framework/cache/data/.gitignore
+frontend-laravel/storage/framework/sessions/*
+!frontend-laravel/storage/framework/sessions/.gitignore
+frontend-laravel/storage/framework/views/*
+!frontend-laravel/storage/framework/views/.gitignore
+frontend-laravel/bootstrap/cache/*
+!frontend-laravel/bootstrap/cache/.gitignore
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
